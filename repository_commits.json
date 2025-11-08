@@ -1,0 +1,58 @@
+{
+  "repositories": {
+    "cangjie_compiler": {
+      "name": "cangjie_compiler",
+      "url": "https://gitcode.com/Cangjie/cangjie_compiler.git",
+      "branch": "dev",
+      "commit_id": "f547aab8fac16c55ba01bbf7bc5a715feaa12ebe",
+      "clone_date": "2025-11-08"
+    },
+    "cangjie_runtime": {
+      "name": "cangjie_runtime",
+      "url": "https://gitcode.com/Cangjie/cangjie_runtime.git",
+      "branch": "dev",
+      "commit_id": "8180e3960457fc4a2d9684f612ab3ae6a613ddaa",
+      "clone_date": "2025-11-08"
+    },
+    "cangjie_tools": {
+      "name": "cangjie_tools",
+      "url": "https://gitcode.com/Cangjie/cangjie_tools.git",
+      "branch": "dev",
+      "commit_id": "92b1356bd0015a9ef0d2440eae098609393d1b49",
+      "clone_date": "2025-11-08"
+    },
+    "cangjie_test": {
+      "name": "cangjie_test",
+      "url": "https://gitcode.com/Cangjie/cangjie_test.git",
+      "branch": "dev",
+      "commit_id": "4cbdeb8f64678e56b7f1b03cae18d3af37726a5c",
+      "clone_date": "2025-11-08"
+    },
+    "cangjie_test_framework": {
+      "name": "cangjie_test_framework",
+      "url": "https://gitcode.com/Cangjie/cangjie_test_framework.git",
+      "branch": "dev",
+      "commit_id": "301a93f7e70740eeea838ba4401a7c49c296e6d3",
+      "clone_date": "2025-11-08"
+    },
+    "cangjie_docs": {
+      "name": "cangjie_docs",
+      "url": "https://gitcode.com/Cangjie/cangjie_docs.git",
+      "branch": "dev",
+      "commit_id": "687e45e76b0fcf3b9bee4f97fceff0b28415a883",
+      "clone_date": "2025-11-08"
+    },
+    "cangjie_build": {
+      "name": "cangjie_build",
+      "url": "https://gitcode.com/Cangjie/cangjie_build.git",
+      "branch": "dev",
+      "commit_id": "74cd6c9666d0f4a3cf8a528360384dc2c2f835fa",
+      "clone_date": "2025-11-08"
+    }
+  },
+  "manifest": {
+    "file": "manifest.xml",
+    "clone_date": "2025-11-08",
+    "total_repositories": 7
+  }
+}
